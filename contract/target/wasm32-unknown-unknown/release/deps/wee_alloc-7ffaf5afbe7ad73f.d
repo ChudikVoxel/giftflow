@@ -1,0 +1,11 @@
+C:\Users\Chij\giftflow\contract\target\wasm32-unknown-unknown\release\deps\wee_alloc-7ffaf5afbe7ad73f.d: C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\lib.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\extra_assert.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\const_init.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\neighbors.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\imp_wasm32.rs
+
+C:\Users\Chij\giftflow\contract\target\wasm32-unknown-unknown\release\deps\libwee_alloc-7ffaf5afbe7ad73f.rlib: C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\lib.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\extra_assert.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\const_init.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\neighbors.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\imp_wasm32.rs
+
+C:\Users\Chij\giftflow\contract\target\wasm32-unknown-unknown\release\deps\libwee_alloc-7ffaf5afbe7ad73f.rmeta: C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\lib.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\extra_assert.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\const_init.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\neighbors.rs C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\imp_wasm32.rs
+
+C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\lib.rs:
+C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\extra_assert.rs:
+C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\const_init.rs:
+C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\neighbors.rs:
+C:\Users\Chij\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\wee_alloc-0.4.5\src\imp_wasm32.rs:
